@@ -1,1 +1,3 @@
-# recipe-pro-215956-216334
+# Recipe Pro
+
+This workspace contains the Recipe Pro monolithic application (frontend-only mode for this deployment). See `RecipeProMonolithicApplication/README.md` for details and how to run.
